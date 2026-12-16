@@ -1,0 +1,849 @@
+{
+ "/faq/aflevering-1-aars-eftersyn-tidslinje.png": {
+  "bytes": 109606,
+  "h": 900,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/faq/aflevering-eftersyn-miniatura.jpg": {
+  "bytes": 81215,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/faq/aflevering-mangelliste-thumb.jpg": {
+  "bytes": 81215,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/faq/br18-50m2-eksempel.png": {
+  "bytes": 202269,
+  "h": 1071,
+  "w": 2031,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/faq/ce-fortrydelse-asbest-overblik.png": {
+  "bytes": 776400,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/faq/ce-maerkning-fortrydelsesret-asbest-thumb.jpg": {
+  "bytes": 152370,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/faq/haandvaerkerfradrag-2025-2027.png": {
+  "bytes": 180626,
+  "h": 1108,
+  "w": 2800,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/faq/haandvaerkerfradrag-snedker-thumb.jpg": {
+  "bytes": 108319,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/faq/klage-over-snedker-trin.png": {
+  "bytes": 691884,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/faq/snedker-kontrakt-ab-forbruger.jpg": {
+  "bytes": 108319,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/faq/traeterrasse-carport-br18-thumb.jpg": {
+  "bytes": 204925,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/faq/traeterrasse-carport-skel-br18.png": {
+  "bytes": 881888,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/faq/uenighed-med-snedkeren-thumb.jpg": {
+  "bytes": 122011,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/faq/uenighed-snedker-miniatura.jpg": {
+  "bytes": 122011,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/guides/fire-gyldne-regler.png": {
+  "bytes": 103702,
+  "h": 1000,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/guides/laengdesamling-og-tapsamling-maal.png": {
+  "bytes": 1098170,
+  "h": 728,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/laerk-holdbarhed-sammenligning.png": {
+  "bytes": 90362,
+  "h": 1000,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/guides/laerk-terrasse-miniatura.jpg": {
+  "bytes": 211487,
+  "h": 690,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/laerk-terrasse-montering-holdbarhed.png": {
+  "bytes": 940393,
+  "h": 724,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/laminatgulv-opbygning-og-fejl-v3.png": {
+  "bytes": 1319804,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/navne-paa-traesamlinger-oversigt.png": {
+  "bytes": 1105595,
+  "h": 728,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/nyt-traegulv-pris-miniatura.png": {
+  "bytes": 2057072,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/olie-eller-traebeskyttelse-miniatura.jpg": {
+  "bytes": 127000,
+  "h": 500,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/guides/olie-vs-traebeskyttelse.jpg": {
+  "bytes": 90800,
+  "h": 512,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/guides/rengoering-af-laminatgulv-miniatura.png": {
+  "bytes": 1988792,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/rengoering-af-laminatgulv-trin.png": {
+  "bytes": 1191020,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/samling-uden-skruer-miniatura.png": {
+  "bytes": 1353499,
+  "h": 728,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/snedker-opgaver-prisoversigt.png": {
+  "bytes": 213020,
+  "h": 1191,
+  "w": 2098,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/guides/snedker-pris-miniatura.jpg": {
+  "bytes": 131018,
+  "h": 688,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/toemrer-vs-snedker-oversigt.png": {
+  "bytes": 846236,
+  "h": 724,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/traegulv-pris-sammenligning-2026.png": {
+  "bytes": 169222,
+  "h": 1111,
+  "w": 2365,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/guides/traegulv-traesort-og-pris-overblik.png": {
+  "bytes": 83355,
+  "h": 1000,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/guides/vask-af-traegulv-miniatura.png": {
+  "bytes": 2238458,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/vask-af-traegulv-overflade-oversigt.png": {
+  "bytes": 1264314,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/vask-saebebehandlet-og-olieret-trin.png": {
+  "bytes": 1150226,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/guides/vedligeholdelse-miniatura.jpg": {
+  "bytes": 112985,
+  "h": 530,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/guides/vedligeholdelse-overblik.png": {
+  "bytes": 88380,
+  "h": 1000,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/images/hero-snedker.jpg": {
+  "bytes": 664834,
+  "h": 756,
+  "w": 1344,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1344
+  ]
+ },
+ "/images/thumbs/bord.jpg": {
+  "bytes": 609398,
+  "h": 864,
+  "w": 1152,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1152
+  ]
+ },
+ "/images/thumbs/skab.jpg": {
+  "bytes": 481430,
+  "h": 864,
+  "w": 1152,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1152
+  ]
+ },
+ "/images/thumbs/trappe.jpg": {
+  "bytes": 580644,
+  "h": 864,
+  "w": 1152,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1152
+  ]
+ },
+ "/images/trae-proever.jpg": {
+  "bytes": 652433,
+  "h": 832,
+  "w": 1248,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1248
+  ]
+ },
+ "/traeleksikon/ask-materialekort-overblik.jpg": {
+  "bytes": 177407,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/traeleksikon/ask-traeleksikon-miniatura.jpg": {
+  "bytes": 120201,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/traeleksikon/ask-traeleksikon-miniatura.png": {
+  "bytes": 2019709,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/traeleksikon/ask-traeleksikon-thumb.jpg": {
+  "bytes": 86856,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/traeleksikon/boeg-materialekort-overblik.png": {
+  "bytes": 92325,
+  "h": 1000,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/traeleksikon/boeg-traesorter-miniatura.png": {
+  "bytes": 1475463,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/traeleksikon/douglasgran-materialekort-overblik.png": {
+  "bytes": 109987,
+  "h": 1000,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/traeleksikon/douglasgran-traesorter-miniatura.png": {
+  "bytes": 1780517,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/traeleksikon/eg-materialekort-overblik.png": {
+  "bytes": 92050,
+  "h": 1000,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/traeleksikon/eg-traeleksikon-miniatura.jpg": {
+  "bytes": 155093,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/traeleksikon/eg-traeleksikon-miniatura.png": {
+  "bytes": 1819035,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/traeleksikon/fyrretrae-materialekort-overblik.png": {
+  "bytes": 105133,
+  "h": 1000,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/traeleksikon/fyrretrae-traesorter-miniatura.png": {
+  "bytes": 1610038,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/traeleksikon/laerk-materialekort-overblik.png": {
+  "bytes": 82901,
+  "h": 1000,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/traeleksikon/laerk-traeleksikon-miniatura.jpg": {
+  "bytes": 130766,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/traeleksikon/laerk-traeleksikon-miniatura.png": {
+  "bytes": 1808393,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/traeleksikon/laerk-traeleksikon-thumb.jpg": {
+  "bytes": 130766,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/traeleksikon/traelister-profiler-miniatura.jpg": {
+  "bytes": 85959,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/traeleksikon/traelister-profiler-miniatura.png": {
+  "bytes": 1446651,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/traeleksikon/traelister-profiler-overblik.png": {
+  "bytes": 879726,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/traeleksikon/traelister-profiler-traeleksikon-thumb.jpg": {
+  "bytes": 85959,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/traeleksikon/traesamlinger-miniatura.jpg": {
+  "bytes": 145958,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ },
+ "/traeleksikon/traesamlinger-miniatura.png": {
+  "bytes": 1839026,
+  "h": 768,
+  "w": 1376,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1376
+  ]
+ },
+ "/traeleksikon/traesamlinger-overblik.jpg": {
+  "bytes": 116814,
+  "h": 1000,
+  "w": 1600,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/traeleksikon/traesamlinger-traeleksikon-thumb.jpg": {
+  "bytes": 145958,
+  "h": 571,
+  "w": 1024,
+  "widths": [
+   96,
+   200,
+   400,
+   800,
+   1024
+  ]
+ }
+}

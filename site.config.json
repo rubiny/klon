@@ -1,0 +1,33 @@
+{
+  "siteName": "SnedkerGuiden",
+  "tagline": "Din komplette guide til snedkerarbejde, træsorter og priser i Danmark",
+  "metaDescription": "Få praktiske råd om snedkerarbejde, træsorter, priser og danske regler. Brug vores prisberegnere, læs guides og find den rette snedker eller tømrer.",
+  "baseUrl": "https://snedkerguiden.dk",
+  "language": "da",
+  "htmlLang": "da-DK",
+  "locale": "da_DK",
+  "defaultOgImage": "/images/hero-snedker.jpg",
+  "organizationLogo": "/logo.svg",
+  "defaultAuthor": "SnedkerGuiden Redaktion",
+  "contactEmail": "hej@snedkerguiden.dk",
+  "autoLinkLexicon": true,
+  "listingsFree": false,
+  "mobilePayNumber": "52730640",
+  "sections": {
+    "guides": {
+      "label": "Vejledninger",
+      "slug": "guides",
+      "description": "Praktiske guides til valg af træ, vedligeholdelse, priser og samarbejde med snedker eller tømrer."
+    },
+    "traeleksikon": {
+      "label": "Træleksikon",
+      "slug": "traeleksikon",
+      "description": "Materialekort med tekniske datasæt for eg, ask, bøg og lærk — samlinger, nøgletal og overflader."
+    },
+    "faq": {
+      "label": "Regler & FAQ",
+      "slug": "faq",
+      "description": "Svar på danske regler, håndværkerfradrag, kontrakter og garanti ved snedkerarbejde."
+    }
+  }
+}

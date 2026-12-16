@@ -1,0 +1,15 @@
+# To samo co .env.example. Skopiuj jako .env obok package.json i uzupełnij.
+# Nie zostawiaj prawdziwych haseł w tym pliku.
+
+NODE_ENV=production
+
+# Wymagane — przy NODE_ENV=production proces kończy się kodem 1, gdy któreś jest puste.
+SESSION_SECRET=
+ADMIN_PASSWORD=
+
+# Opcjonalnie
+LISTINGS_FREE=false
+MOBILEPAY_NUMBER=52730640
+
+# PORT zwykle ustawia cPanel / lsnode
+# PORT=

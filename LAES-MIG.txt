@@ -1,0 +1,39 @@
+SnedkerGuiden — wgrywka na idhosting (cPanel / Node.js)
+========================================================
+
+1. Wgraj ZAWARTOŚĆ tego folderu (nie sam folder deploy-til-server) do
+   Application root z cPanel „Setup Node.js App” — zwykle ~/nazwa_app obok public_html,
+   NIE samo public_html/domena jako „folder domeny” bez aplikacji Node (wtedy 503).
+   W File Manager w application root od razu widać package.json (nie w podfolderze
+   deploy-til-server/). NIE wgrywaj node_modules z PC — better-sqlite3 jest binarką z Windows i na Linuksie znowu da 503.
+
+2. W cPanel → Setup Node.js App (lub podobne):
+   - Wersja Node: 20 LTS (lub nowsza zgodna z package.json).
+   - Plik startowy: src/server.js
+   - Katalog aplikacji: ten sam co wgrane pliki.
+
+3. Uruchom „NPM Install” w panelu (albo SSH: npm ci --omit=dev).
+   W katalogu jest .npmrc z ignore-scripts=true: kompilacja better-sqlite3 na tym PC pada
+   (brak Windows SDK), a paczka npm ma gotową binarkę linux-x64. Nie kopiuj node_modules.
+
+4. Zmienne środowiskowe (wymagane na produkcji: SESSION_SECRET, ADMIN_PASSWORD, NODE_ENV=production):
+   Skopiuj .env.example → .env obok package.json, uzupełnij obie wartości i wgraj .env na serwer.
+   lsnode ustawia NODE_ENV=production. Puste pola w panelu nie zasłaniają uzupełnionego .env.
+   Bez tych dwóch zmiennych proces kończy się od razu (HTTP 503). NIE wgrywaj .env z prawdziwymi
+   sekretami do repozytorium.
+   - MobilePay: numer 52730640 jest w site.config.json (mobilePayNumber) i jako MOBILEPAY_NUMBER.
+     Puste pole = strona płatności powie, że numer nie jest ustawiony. Bez Vipps API.
+   - Profil powstaje dopiero po „Godkend & publicer” w /admin, gdy wpłata przyszła i numer telefonu nadawcy się zgadza.
+
+   W logach przy błędzie startu szukaj linii: ERROR [snedkerguiden] ...
+
+5. Pierwszy start: folder data/ bez pliku snedkerguiden.sqlite — aplikacja utworzy bazę.
+   NIE NADPISUJ snedkerguiden.sqlite (ani *.sqlite-wal / *.shm), jeśli serwer już działa na produkcji.
+
+6. Restart aplikacji w panelu (lub: pm2 start ecosystem.config.cjs --env production).
+
+7. Sprawdź:
+   - https://twoja-domena/haandvaerkere
+   - /admin (logowanie hasłem z ADMIN_PASSWORD)
+
+Uwaga: node_modules nie jest w paczce — instalacja na serwerze jest obowiązkowa.

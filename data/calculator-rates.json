@@ -1,0 +1,143 @@
+{
+  "lastUpdated": "2026-12-12",
+  "version": 3,
+  "furniture": {
+    "vatRate": 0.25,
+    "materialShare": 0.42,
+    "laborShare": 0.58,
+    "rangeLow": 0.88,
+    "rangeHigh": 1.15,
+    "basePerFrontM2": {
+      "skab": 4200,
+      "reol": 3600
+    },
+    "basePerTopM2": {
+      "bord": 5200
+    },
+    "basePerLinearMeter": {
+      "koekken": 6800
+    },
+    "minFrontAreaM2": {
+      "skab": 1.2,
+      "reol": 1.0
+    },
+    "minTopAreaM2": {
+      "bord": 0.8
+    },
+    "minLinearMeters": {
+      "koekken": 2
+    },
+    "install": {
+      "baseExVat": 2200,
+      "perFrontM2ExVat": 450,
+      "perLinearMeterExVat": 800
+    },
+    "regions": [
+      { "id": "standard", "label": "Øvrige Danmark", "multiplier": 1.0, "default": true },
+      {
+        "id": "hovedstaden",
+        "label": "Hovedstadsområdet (tillæg på arbejde & montering)",
+        "multiplier": 1.08
+      }
+    ],
+    "materials": [
+      { "id": "mdf", "label": "MDF (klargjort til maling / sprøjtelakeret)", "multiplier": 1.0 },
+      { "id": "birch", "label": "Birkekrydsfiner / fineret eg", "multiplier": 1.15 },
+      { "id": "oak", "label": "Massiv europæisk eg", "multiplier": 1.45, "default": true },
+      { "id": "ash", "label": "Massiv ask", "multiplier": 1.3 },
+      { "id": "walnut", "label": "Massiv valnød", "multiplier": 1.75 }
+    ],
+    "finishes": [
+      { "id": "oil", "label": "Naturolie / sæbe", "multiplier": 1.0 },
+      { "id": "wax", "label": "Hårdvoksolie (mat)", "multiplier": 1.12 },
+      { "id": "lacquer", "label": "Professionel sprøjtelakering", "multiplier": 1.22 }
+    ],
+    "complexity": [
+      { "id": "std", "label": "Standard (åbne fag / enkle låger)", "multiplier": 1.0 },
+      { "id": "mid", "label": "Mellem (skuffer med soft-close)", "multiplier": 1.25 },
+      { "id": "high", "label": "Høj (sinkede skuffer, integreret lys)", "multiplier": 1.5 }
+    ],
+    "projectTypes": {
+      "skab": {
+        "summary": "Indbygget garderobe, walk-in eller niche – prisen følger synlig frontflade (m²).",
+        "defaults": { "dimA": 220, "dimB": 240 },
+        "limits": { "dimA": { "min": 40, "max": 800 }, "dimB": { "min": 30, "max": 400 } },
+        "labelA": "Bredde front (cm)",
+        "labelB": "Højde (cm)",
+        "placeholderA": "fx 220",
+        "placeholderB": "fx 240",
+        "hint": "Vi estimerer ud fra synlig frontflade (bredde × højde) inkl. sokkel og låger."
+      },
+      "reol": {
+        "summary": "Åben eller lukket reol på mål – estimeret ud fra frontareal (m²).",
+        "defaults": { "dimA": 180, "dimB": 200 },
+        "limits": { "dimA": { "min": 40, "max": 600 }, "dimB": { "min": 30, "max": 350 } },
+        "labelA": "Bredde (cm)",
+        "labelB": "Højde (cm)",
+        "placeholderA": "fx 180",
+        "placeholderB": "fx 200",
+        "hint": "Åben reol: frontareal (bredde × højde). Dybde indgår i gennemsnitsprisen."
+      },
+      "bord": {
+        "summary": "Massivt spisebord – kun bordpladens længde × bredde (m²); ben beregnes ikke særskilt.",
+        "defaults": { "dimA": 220, "dimB": 95 },
+        "limits": { "dimA": { "min": 60, "max": 400 }, "dimB": { "min": 50, "max": 150 } },
+        "labelA": "Bordplade længde (cm)",
+        "labelB": "Bordplade bredde (cm)",
+        "placeholderA": "fx 220",
+        "placeholderB": "fx 95",
+        "hint": "Kun pladens mål – benhøjde påvirker ikke prisestimatet.",
+        "warnIfBAbove": 150,
+        "warnIfBMessage": "Bredde over 150 cm er usædvanlig til spisebord – er det ikke benhøjde?"
+      },
+      "koekken": {
+        "summary": "Snedkerkøkken – vejledende kr. pr. løbende meter skabsfront (underskabe + overskabe).",
+        "defaults": { "dimA": 400, "dimB": 60 },
+        "limits": { "dimA": { "min": 100, "max": 1200 }, "dimB": { "min": 40, "max": 80 } },
+        "labelA": "Løbende meter skabsfront (cm)",
+        "labelB": "Typisk skabsdybde (cm)",
+        "placeholderA": "fx 400 (= 4 løbende meter)",
+        "placeholderB": "fx 60",
+        "hint": "Prisen er pr. løbende meter underskabe/over-/højskabe – dybde er vejledende og påvirker ikke lm-prisen."
+      }
+    }
+  },
+  "wood": {
+    "oilCoverageM2PerLiterPerCoat": 10,
+    "oilCoverageNote": "Vejledende for hårdvoksolie på bordplader (ca. 8–12 m²/L); første lag trækker mere i endetræ.",
+    "wasteFactorOil": 1.1,
+    "minOilLiters": 0.25,
+    "retailBottleLiters": [0.75, 2.5],
+    "lacquerNote": "Sprøjtelak og PU-lak har andet forbrug (ofte 8–14 m²/L). Her regnes kun mængde hårdvoksolie / træolie.",
+    "defaults": { "lengthCm": 240, "widthCm": 62, "thicknessMm": 40 },
+    "limits": {
+      "lengthCm": { "min": 10, "max": 1000 },
+      "widthCm": { "min": 10, "max": 300 },
+      "thicknessMm": { "min": 10, "max": 120 }
+    },
+    "species": [
+      { "id": "oak", "label": "Eg", "densityKgM3": 720, "default": true },
+      { "id": "ash", "label": "Ask", "densityKgM3": 680 },
+      { "id": "beech", "label": "Bøg", "densityKgM3": 710 },
+      { "id": "pine", "label": "Fyr / nåletræ", "densityKgM3": 500 },
+      { "id": "walnut", "label": "Valnød", "densityKgM3": 670 }
+    ],
+    "coatScenarios": [
+      {
+        "id": "refresh",
+        "label": "2 lag – kun overside (vedligehold)",
+        "faces": 1,
+        "coatsPerFace": 2,
+        "hint": "To lag på den synlige flade – typisk genolie af eksisterende bordplade."
+      },
+      {
+        "id": "new_install",
+        "label": "3 lag – top og bund (ny bordplade)",
+        "faces": 2,
+        "coatsPerFace": 3,
+        "default": true,
+        "hint": "Tre lag på overside og tre på underside – anbefales ved ny montering mod fugt."
+      }
+    ]
+  }
+}

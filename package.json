@@ -1,0 +1,26 @@
+{
+  "name": "snedkerguiden-cms",
+  "version": "1.0.0",
+  "description": "Lightweight SEO-first Knowledge Hub, Træleksikon & Calculator CMS for Danish Carpentry (Snedker/Tømrer)",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "new": "node scripts/new-article.js",
+    "test": "node test/go-live.test.js && node test/vipps-webhook.test.js",
+    "test:vipps-webhook": "node scripts/test-vipps-webhook.js",
+    "build:css": "node tools/build-css.js",
+    "check:css": "node tools/build-css.js --check"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "gray-matter": "^4.0.3",
+    "marked": "^15.0.7",
+    "multer": "^2.5.0"
+  }
+}
