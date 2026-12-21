@@ -5,6 +5,37 @@ PassengerNodejs "/home/lissidk/nodevenv/snedkerguiden.dk/24/bin/node"
 PassengerAppType node
 PassengerStartupFile src/server.js
 # DO NOT REMOVE. CLOUDLINUX PASSENGER CONFIGURATION END
+
+# BEGIN SnedkerGuiden private-file deny
+# LiteSpeed/Apache can serve existing files from the application root before
+# Passenger/Node. Deny non-public paths even if a request never reaches Express.
+Options -Indexes
+<IfModule mod_authz_core.c>
+  <FilesMatch "(?i)^(?:package\.json|package-lock\.json|site\.config\.json|\.npmrc|\.gitignore|\.env(?:\..*)?|env-cpanel\.example|LAES-MIG\.txt|README\.md|ecosystem\.config\.cjs|app\.js|_seed-import\.js|cpanel-diagnose\.js|php\.ini)$">
+    Require all denied
+  </FilesMatch>
+  <FilesMatch "(?i)\.sqlite(?:-wal|-shm)?$">
+    Require all denied
+  </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+  <FilesMatch "(?i)^(?:package\.json|package-lock\.json|site\.config\.json|\.npmrc|\.gitignore|\.env(?:\..*)?|env-cpanel\.example|LAES-MIG\.txt|README\.md|ecosystem\.config\.cjs|app\.js|_seed-import\.js|cpanel-diagnose\.js|php\.ini)$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+  <FilesMatch "(?i)\.sqlite(?:-wal|-shm)?$">
+    Order allow,deny
+    Deny from all
+  </FilesMatch>
+</IfModule>
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule (^|/)\.(?!well-known(?:/|$)) - [F,L]
+  RewriteRule ^(?:data|src|node_modules|scripts|tools|test|content|backup|tmp)(?:/|$) - [F,L,NC]
+  RewriteRule \.sqlite(?:-wal|-shm)?$ - [F,L,NC]
+  RewriteRule \.(?:md|markdown)$ - [F,L,NC]
+</IfModule>
+# END SnedkerGuiden private-file deny
 # BEGIN cPanel-generated php ini directives, do not edit
 # Manual editing of this file may result in unexpected behavior.
 # To make changes to this file, use the cPanel MultiPHP INI Editor (Home >> Software >> MultiPHP INI Editor)

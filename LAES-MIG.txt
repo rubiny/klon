@@ -27,13 +27,24 @@ SnedkerGuiden — wgrywka na idhosting (cPanel / Node.js)
 
    W logach przy błędzie startu szukaj linii: ERROR [snedkerguiden] ...
 
-5. Pierwszy start: folder data/ bez pliku snedkerguiden.sqlite — aplikacja utworzy bazę.
-   NIE NADPISUJ snedkerguiden.sqlite (ani *.sqlite-wal / *.shm), jeśli serwer już działa na produkcji.
+5. Baza SQLite: domyślnie ../snedkerguiden-private/snedkerguiden.sqlite
+   (katalog obok application root, poza drzewem WWW). LISTING_DB_PATH nadal nadpisuje ścieżkę.
+   Przy starcie, jeśli nowej bazy nie ma, a istnieje data/snedkerguiden.sqlite, aplikacja skopiuje starą bazę.
+   NIE NADPISUJ działającej bazy. Po sprawdzeniu, że katalog działa, usuń z serwera stare
+   data/snedkerguiden.sqlite, data/snedkerguiden.sqlite-wal i data/snedkerguiden.sqlite-shm.
+   data/ nadal trzyma calculator-rates.json, image-manifest.json i seed directory.json — te pliki
+   nie mogą być publicznie dostępne.
 
 6. Restart aplikacji w panelu (lub: pm2 start ecosystem.config.cjs --env production).
+   Wgraj też zaktualizowany .htaccess. Na produkcji LiteSpeed serwuje istniejące pliki zanim
+   Node dostanie żądanie, więc same poprawki w src/server.js nie zamykają /data ani /src.
 
 7. Sprawdź:
    - https://twoja-domena/haandvaerkere
    - /admin (logowanie hasłem z ADMIN_PASSWORD)
+   - https://twoja-domena/data/directory.json → 403 albo 404
+   - https://twoja-domena/src/server.js → 403 albo 404
+   - https://twoja-domena/package.json → 403 albo 404
+   - https://twoja-domena/data/snedkerguiden.sqlite → 403 albo 404
 
 Uwaga: node_modules nie jest w paczce — instalacja na serwerze jest obowiązkowa.
