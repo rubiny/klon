@@ -100,6 +100,7 @@ const {
 } = require('./lib/directory');
 const { getDb } = require('./lib/listing-store');
 const { createRateLimiter } = require('./lib/rate-limit');
+const { denyPrivatePaths } = require('./lib/private-paths');
 const vipps = require('./lib/vipps');
 const { acceptListingPhotos } = require('./lib/listing-uploads');
 const {
@@ -117,6 +118,7 @@ const activeSessions = new Set();
 const checkoutManageTokens = new Map();
 
 app.set('trust proxy', 1);
+app.use(denyPrivatePaths);
 
 app.use((req, res, next) => {
   const host = String(req.headers.host || '').replace(/:\d+$/, '').toLowerCase();
@@ -716,8 +718,10 @@ app.post('/admin/directory/approve/:orderId', requireAdmin, (req, res) => {
 });
 
 app.post('/admin/directory/export-json', requireAdmin, (req, res) => {
-  const out = exportDirectoryJson();
-  res.redirect('/admin?msg=' + encodeURIComponent(`Eksporteret til ${out}`));
+  const payload = exportDirectoryJson();
+  res.setHeader('Content-Type', 'application/json; charset=utf-8');
+  res.setHeader('Content-Disposition', 'attachment; filename="directory-public.json"');
+  res.send(JSON.stringify(payload, null, 2));
 });
 
 app.get('/admin/new', requireAdmin, (req, res) => {

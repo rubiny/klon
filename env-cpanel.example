@@ -13,3 +13,6 @@ MOBILEPAY_NUMBER=52730640
 
 # PORT zwykle ustawia cPanel / lsnode
 # PORT=
+
+# Opcjonalnie: SQLite poza katalogiem WWW. Domyślnie ../snedkerguiden-private/snedkerguiden.sqlite
+# LISTING_DB_PATH=

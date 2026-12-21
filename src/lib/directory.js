@@ -476,8 +476,8 @@ function deleteListing(slug) {
   return store.deleteListingBySlug(slug);
 }
 
-function exportDirectoryJson(targetPath) {
-  return store.exportToJson(targetPath);
+function exportDirectoryJson() {
+  return store.exportToJson();
 }
 
 function checkoutPriceDkk(listing) {

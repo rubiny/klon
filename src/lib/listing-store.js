@@ -12,9 +12,28 @@ try {
   process.exit(1);
 }
 
-const DATA_DIR = path.join(__dirname, '..', '..', 'data');
-const DB_PATH = process.env.LISTING_DB_PATH || path.join(DATA_DIR, 'snedkerguiden.sqlite');
+const APP_ROOT = path.join(__dirname, '..', '..');
+const DATA_DIR = path.join(APP_ROOT, 'data');
+const LEGACY_DB_PATH = path.join(DATA_DIR, 'snedkerguiden.sqlite');
 const LEGACY_JSON_PATH = path.join(DATA_DIR, 'directory.json');
+const PRIVATE_DIR = path.join(APP_ROOT, '..', 'snedkerguiden-private');
+
+function resolveDbPath() {
+  const fromEnv = String(process.env.LISTING_DB_PATH || '').trim();
+  if (fromEnv) return path.resolve(fromEnv);
+  try {
+    fs.mkdirSync(PRIVATE_DIR, { recursive: true });
+    fs.accessSync(PRIVATE_DIR, fs.constants.W_OK);
+    return path.join(PRIVATE_DIR, 'snedkerguiden.sqlite');
+  } catch (err) {
+    console.error(
+      `ERROR [snedkerguiden] Cannot use private DB directory ${PRIVATE_DIR}: ${err.message}. Falling back to ${LEGACY_DB_PATH}.`
+    );
+    return LEGACY_DB_PATH;
+  }
+}
+
+const DB_PATH = resolveDbPath();
 
 const LISTING_COLUMNS = [
   'order_id',
@@ -53,6 +72,30 @@ function ensureDataDir() {
   if (!fs.existsSync(DATA_DIR)) {
     fs.mkdirSync(DATA_DIR, { recursive: true });
   }
+}
+
+function ensureDbDir() {
+  const dir = path.dirname(DB_PATH);
+  if (!fs.existsSync(dir)) {
+    fs.mkdirSync(dir, { recursive: true });
+  }
+}
+
+function copyIfExists(fromPath, toPath) {
+  if (!fs.existsSync(fromPath) || fs.existsSync(toPath)) return;
+  fs.copyFileSync(fromPath, toPath);
+}
+
+function migrateLegacyDbIfNeeded() {
+  if (path.resolve(DB_PATH) === path.resolve(LEGACY_DB_PATH)) return;
+  if (fs.existsSync(DB_PATH) || !fs.existsSync(LEGACY_DB_PATH)) return;
+  ensureDbDir();
+  copyIfExists(LEGACY_DB_PATH, DB_PATH);
+  copyIfExists(`${LEGACY_DB_PATH}-wal`, `${DB_PATH}-wal`);
+  copyIfExists(`${LEGACY_DB_PATH}-shm`, `${DB_PATH}-shm`);
+  console.warn(
+    `[snedkerguiden] Copied legacy SQLite from ${LEGACY_DB_PATH} to ${DB_PATH}. After verifying the site, delete data/snedkerguiden.sqlite* so a failed deny rule cannot expose the old files.`
+  );
 }
 
 function runMigrations(database) {
@@ -250,6 +293,8 @@ function importLegacyJson(database) {
 function getDb() {
   if (db) return db;
   ensureDataDir();
+  migrateLegacyDbIfNeeded();
+  ensureDbDir();
   db = new Database(DB_PATH);
   db.pragma('journal_mode = WAL');
   runMigrations(db);
@@ -423,11 +468,42 @@ function activateListing(orderId, { paymentMethod, transactionRef } = {}) {
   return null;
 }
 
-function exportToJson(filePath = LEGACY_JSON_PATH) {
-  const listings = getAllListingsRaw();
-  ensureDataDir();
-  fs.writeFileSync(filePath, JSON.stringify({ listings }, null, 2), 'utf8');
-  return filePath;
+const PUBLIC_EXPORT_FIELDS = [
+  'slug',
+  'companyName',
+  'cvr',
+  'specialty',
+  'region',
+  'city',
+  'address',
+  'phone',
+  'email',
+  'website',
+  'openingHours',
+  'thumbnail',
+  'rating',
+  'reviewCount',
+  'shortBio',
+  'description',
+];
+
+function toPublicExportListing(listing) {
+  const out = {};
+  for (const field of PUBLIC_EXPORT_FIELDS) {
+    out[field] = listing[field] == null ? (field === 'reviewCount' ? 0 : '') : listing[field];
+  }
+  if (listing.rating == null) out.rating = null;
+  return out;
+}
+
+function exportPublicListings() {
+  return getAllListingsRaw()
+    .filter((item) => item && item.status === 'active' && !isExpiredActive(item))
+    .map(toPublicExportListing);
+}
+
+function exportToJson() {
+  return { listings: exportPublicListings() };
 }
 
 function setPayerPhone(orderId, phone) {
@@ -464,5 +540,7 @@ module.exports = {
   isExpiredActive,
   markExpiredIfNeeded,
   DB_PATH,
+  LEGACY_DB_PATH,
   LEGACY_JSON_PATH,
+  PRIVATE_DIR,
 };

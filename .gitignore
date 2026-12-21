@@ -3,6 +3,9 @@ node_modules/
 public/uploads/
 data/snedkerguiden.sqlite
 data/snedkerguiden.sqlite-*
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
 *.log
 # katalogi robocze audytu / kopie zapasowe przed wdrozeniem
 tmp/
